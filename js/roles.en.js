@@ -47,14 +47,5 @@ const ROLES_EN = [
       {name:'Analytics', html:()=>'<p>Tracked what worked for the coffee shop: which promos paid off, which posts brought in guests, and on which days and hours sales dipped.</p><p>In my 2026 projects I focused on web analytics: funnels, GA4 events, UTM tagging, an SEO foundation, lead reconciliation and ad impression accounting in VK ORD.</p>'},
       {name:'Certificates', html:()=>'<p>I keep learning marketing and online sales.</p>'+certs(true)}
     ]
-  },
-  {
-    label:'Administrator', sub:'my first real job, at 17',
-    meta:'where it all began', title:'Kids’ shooting gallery administrator',
-    lead:'My first job, at seventeen: administrator at a shooting gallery. I worked with children and their parents.',
-    branches:[
-      {name:'Working with kids', html:()=>'<p>Explained the rules, taught kids to shoot and kept things in order. That’s where I realized I can find common ground with all kinds of people.</p>'},
-      {name:'Order', html:()=>li(['Kept visitors safe','Welcomed guests and ran the till','Kept the venue tidy and under control'])}
-    ]
   }
 ];

@@ -34,7 +34,6 @@ a{color:inherit}
 .ph-deputy{background-image:url("../img/deputy.jpg")}
 .ph-coffee{background-image:url("../img/marketing.jpg")}
 .ph-teach{background-image:url("../img/teacher.jpg")}
-.ph-admin{background-image:url("../img/admin.jpg")}
 
 
 /* ===== Первый экран ===== */
@@ -57,7 +56,7 @@ a{color:inherit}
 .note{font-family:var(--hand);font-size:clamp(22px,2.4vw,28px);color:var(--pencil);margin:0 0 6px 6px;transform:rotate(-1deg)}
 .strip-scroll{overflow-x:auto;padding:18px 4px 26px;margin:0 -4px}
 .strip{--hole:repeating-linear-gradient(90deg,transparent 0 10px,var(--bg) 10px 22px,transparent 22px 32px);
-  display:grid;grid-template-columns:repeat(5,minmax(170px,1fr));gap:10px;min-width:900px;background:var(--film);padding:34px 12px;position:relative;border-radius:3px}
+  display:grid;grid-template-columns:repeat(4,minmax(170px,1fr));gap:10px;min-width:740px;background:var(--film);padding:34px 12px;position:relative;border-radius:3px}
 .strip::before,.strip::after{content:"";position:absolute;left:12px;right:12px;height:12px;background:var(--hole);border-radius:2px}
 .strip::before{top:11px}.strip::after{bottom:11px}
 .edge{position:absolute;font-family:var(--sans);font-size:11px;letter-spacing:.08em;color:var(--film-edge);opacity:.85;bottom:-1px;white-space:nowrap}
