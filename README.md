@@ -18,7 +18,7 @@
 | ШколаОнлайн — электронный журнал и дневник | [Diary_shool](https://github.com/alessstft/Diary_shool) | [PDF](presentations/shkola-online.pdf) · [PPTX](presentations/shkola-online.pptx) · [текст](presentations/shkola-online-story.md) |
 | React и Angular: от доски заявок до ИИ-диспетчера | [React](https://github.com/alessstft/React) | [PDF](presentations/react-course.pdf) · [PPTX](presentations/react-course.pptx) · [текст](presentations/react-course-story.md) |
 | Yandex Cloud: инфраструктура и сайт «Горизонт» | [yandex_cloud](https://github.com/alessstft/yandex_cloud) | [PDF](presentations/yandex-cloud.pdf) · [PPTX](presentations/yandex-cloud.pptx) · [текст](presentations/yandex-cloud-story.md) |
-| Зимняя практика РПО · 2026: веб-аналитика и SEO | [winter-practice-2026-template-main](https://github.com/alessstft/winter-practice-2026-template-main) | [PDF](presentations/winter-practice.pdf) · [PPTX](presentations/winter-practice.pptx) · [текст](presentations/winter-practice-story.md) |
+| Зимняя практика РПО · 2026: маркетинг, SEO и воронка заявок | [winter-practice-2026-template-main](https://github.com/alessstft/winter-practice-2026-template-main) | [PDF](presentations/winter-practice-2026-full.pdf) · [PPTX](presentations/winter-practice-2026-full.pptx) |
 | Рейтинг VPS/VDS + VK ORD | [VK_ORD_API](https://github.com/alessstft/VK_ORD_API) | [PDF](presentations/vk-ord.pdf) · [PPTX](presentations/vk-ord.pptx) · [текст](presentations/vk-ord-story.md) |
 
 ## Как добавить новый проект

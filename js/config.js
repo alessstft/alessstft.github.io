@@ -103,30 +103,28 @@ const CONFIG = {
       }
     },
     {
-      title: 'Зимняя практика РПО · 2026: веб-аналитика и SEO',
-      role:  'Веб-аналитик · SEO · маркетолог',
+      title: 'Зимняя практика РПО · 2026: маркетинг, SEO и воронка заявок',
+      role:  'Маркетолог · веб-аналитик · SEO',
       year:  '2026',
       spec:  ['marketing'],
-      stack: ['GA4', 'UTM', 'SEO', 'Google Таблицы', 'Apps Script', 'n8n', 'HTML/CSS/JS', 'QA'],
-      desc:  'Пять дней зимней академии: веб-аналитика и SEO-база сайта, разбор воронки и качества данных, UTM-метки и GA4, приём заявок в Google Таблицу, сайт барбершопа «Фейд Клаб» с 20 событиями аналитики, календарём записи и формой, а также QA-сверка и приёмка проекта.',
+      stack: ['GA4', 'UTM', 'SEO', 'Lighthouse', 'Google Таблицы', 'Apps Script', 'n8n', 'HTML/CSS/JS', 'QA'],
+      desc:  'Пять дней практики: как трафик превращается в заявки. Воронка и качество данных, UTM и GA4, SEO-фундамент сайта, онлайн-запись и приёмник лидов, кейс барбершопа «Фейд Клаб» с 20 событиями и контрольная заявка.',
       highlights: [
-        '20 отчётов за 5 дней: воронка 40% против 30%, чистка реестра заявок, сверка 254 / 22 / 19 / 13',
-        'Сайт «Фейд Клаб»: 8 страниц + 404, 20 событий GA4, 12 UTM-меток, календарь на 14 дней и .ics',
-        'SEO-база: уникальные title и description, Open Graph, OG-картинки, один h1 и семантические h2',
-        'Приёмник Apps Script: 13 столбцов, защита от дублей, 14 проверок из 14 на Node-моке'
+        'Воронка 10 → 8 → 6 → 3 → 4 и конверсия 40% / 30%: расхождение реестра и GA4 разобрано по шагам',
+        'Сайт «Фейд Клаб»: 9 страниц на Vercel, Lighthouse 93 / 100 / 100, 20 событий GA4, 13 UTM-меток и 6 пар source / medium',
+        'Приёмник лидов: 13 столбцов, 14/14 проверок, защита от дублей; 40 микроконверсий за 30 минут подтверждены в GA4'
       ],
-      url:   'presentations/winter-practice.pdf',
+      url:   'presentations/winter-practice-2026-full.pdf',
       repo:  'https://github.com/alessstft/winter-practice-2026-template-main',
       demo:  'https://ga4-analytics-lab-woad.vercel.app',
       en: {
-        title: 'Winter Practice 2026: web analytics & SEO',
-        role:  'Web analyst · SEO · marketer',
-        desc:  'Five days of the winter academy: web analytics and an SEO foundation for the website, funnel and data-quality analysis, UTM tags and GA4, collecting leads in Google Sheets, a barbershop “Fade Club” website with 20 analytics events, a booking calendar and a form, plus QA reconciliation and project acceptance.',
+        title: 'Winter Practice 2026: marketing, SEO & lead funnel',
+        role:  'Marketer · web analyst · SEO',
+        desc:  'Five days of practice: how traffic turns into leads. Funnel and data quality, UTM and GA4, an SEO foundation for the website, online booking and a lead receiver, the “Fade Club” barbershop case with 20 events, and a control lead.',
         highlights: [
-          '20 reports in 5 days: 40% vs 30% conversion, lead registry cleanup, reconciliation 254 / 22 / 19 / 13',
-          '“Fade Club” website: 8 pages + 404, 20 GA4 events, 12 UTM tags, a 14-day booking calendar and .ics',
-          'SEO foundation: unique title and description, Open Graph, OG images, a single h1 and semantic h2',
-          'Apps Script lead receiver: 13 columns, duplicate protection, 14/14 checks on a Node mock'
+          'Funnel 10 → 8 → 6 → 3 → 4 and 40% / 30% conversion: the registry vs GA4 gap broken down step by step',
+          '“Fade Club” website: 9 pages on Vercel, Lighthouse 93 / 100 / 100, 20 GA4 events, 13 UTM tags and 6 source / medium pairs',
+          'Lead receiver: 13 columns, 14/14 checks, duplicate protection; 40 micro-conversions in 30 minutes confirmed in GA4'
         ]
       }
     },

@@ -40,8 +40,8 @@ const specIntro = {
     en: '<p>Development, infrastructure and automation — projects where I built the product myself or led the team.</p>'
   },
   marketing: {
-    ru: '<p>Веб-аналитика, SEO-база сайта, UTM-разметка и учёт рекламных показов — проекты на стыке маркетинга и данных.</p>',
-    en: '<p>Web analytics, an SEO foundation, UTM tagging and ad impression accounting — projects at the intersection of marketing and data.</p>'
+    ru: '<p>Веб-аналитика, SEO-база сайта, UTM-разметка, воронка заявок и учёт рекламных показов — проекты на стыке маркетинга и данных.</p>',
+    en: '<p>Web analytics, an SEO foundation, UTM tagging, a lead funnel and ad impression accounting — projects at the intersection of marketing and data.</p>'
   }
 };
 const specProjects = (spec, en) => (en ? specIntro[spec].en : specIntro[spec].ru) + projectsList(bySpec(spec, en), en);
