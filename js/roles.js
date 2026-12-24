@@ -14,7 +14,39 @@ const certs = en => '<div class="certs">' + (CONFIG.certificates || []).map(c =>
     '<span class="cert-t">' + t.title + '</span><span class="cert-o">' + t.org + ', ' + t.year + '</span></a>';
 }).join('') + '</div>';
 
+// Карточка проекта: описание, стек, результаты и ссылки (презентация, GitHub, демо)
+const projectCard = (p, en) => {
+  const t = en && p.en ? { ...p, ...p.en } : p;
+  const links = [];
+  if (p.url) links.push('<a class="gh" href="' + p.url + '" target="_blank" rel="noopener">' + (en ? 'Presentation' : 'Презентация') + ' ↗</a>');
+  if (p.repo) links.push('<a class="gh gh-line" href="' + p.repo + '" target="_blank" rel="noopener">GitHub ↗</a>');
+  if (p.demo) links.push('<a class="gh gh-line" href="' + p.demo + '" target="_blank" rel="noopener">' + (en ? 'Live demo' : 'Демо') + ' ↗</a>');
+  const stack = (p.stack || []).map(s => '<span class="tag">' + s + '</span>').join('');
+  const points = (t.highlights || []).map(h => '<li>' + h + '</li>').join('');
+  return '<article class="project">' +
+    '<div class="project-top"><h4>' + t.title + '</h4>' + (p.year ? '<span class="project-year">' + p.year + '</span>' : '') + '</div>' +
+    '<p class="who">' + t.role + '</p>' +
+    (stack ? '<div class="project-stack">' + stack + '</div>' : '') +
+    '<p>' + t.desc + '</p>' +
+    (points ? '<ul class="project-points">' + points + '</ul>' : '') +
+    (links.length ? '<div class="project-links">' + links.join('') + '</div>' : '') +
+    '</article>';
+};
+const projectsList = (list, en) => '<div class="projects">' + list.map(p => projectCard(p, en)).join('') + '</div>';
+const isNewProject = p => p.year === '2026';
+
 const ROLES = [
+  {
+    id:'projects', label:'Мои проекты', sub:'8 работ · GitHub',
+    meta:'портфолио · 2026', title:'Проекты, которые можно открыть',
+    sz:'cover', pos:'50% 40%',
+    lead:'Пять новых проектов 2026 года и три ранних кейса: школьный журнал на ASP.NET Core, React/Angular-приложение с ИИ-диспетчером, облачная инфраструктура в Yandex Cloud, зимняя практика по веб-аналитике и интеграция с VK ORD. У каждого — презентация и ссылка на GitHub.',
+    branches:[
+      {name:'Проекты · 2026', html:()=>projectsList(CONFIG.projects.filter(isNewProject), false)},
+      {name:'Ранние кейсы', html:()=>projectsList(CONFIG.projects.filter(p=>!isNewProject(p)), false)},
+      {name:'Стек', html:()=>'<p>Инструменты, в которых я делаю проекты:</p><div class="chips">'+CONFIG.stack.map(s=>'<span class="chip">'+s+'</span>').join('')+'</div><p>У каждого проекта выше — короткое описание, три главных результата, презентация и ссылка на GitHub. Презентации лежат в папке <a class="gh" href="presentations/">presentations/</a> этого репозитория.</p>'}
+    ]
+  },
   {
     id:'dev', label:'Программист', sub:'менеджер проектов',
     meta:'путь: разработчик → тимлид → проджект-менеджер(PM)', title:'Разработка и управление проектами',
@@ -24,7 +56,7 @@ const ROLES = [
       {name:'Менеджер проекта', html:()=>'<p>Сейчас отвечаю за то, чтобы проект дошёл до результата — в срок и в том виде, который нужен заказчику.</p>'+li(['Перевожу задачи бизнеса на понятный команде язык и обратно','Планирую спринты и слежу за ростом продукта','Держу связь между заказчиком и разработчиками','Слежу за качеством перед каждым релизом'])},
       {name:'Тимлид', html:()=>'<p>Вела и веду команду разработчиков: от распределения задач до запуска.</p>'+li(['Распределяла задачи с учётом сильных сторон каждого','Проверяла код и помогала решать сложные задачи','Принимала технические решения вместе с командой','Помогала новичкам быстрее влиться в проект'])},
       {name:'Разработчик', html:()=>'<p>Развиваюсь во фронтенде: люблю, когда интерфейс не только работает, но и приятен в руках. В части проектов вела серверную часть или приходилось писать на full-stack.</p><div class="chips">'+CONFIG.stack.map(s=>'<span class="chip">'+s+'</span>').join('')+'</div>'},
-      {name:'Проекты', html:()=>'<div class="projects">'+CONFIG.projects.map(p=>'<div class="project"><h4>'+p.title+'</h4><p class="who">'+p.role+'</p><p>'+p.desc+'</p>'+(p.url?'<a class="gh" href="'+p.url+'" target="_blank" rel="noopener">Открыть презентацию к проекту</a>':'')+'</div>').join('')+'</div>'}
+      {name:'Проекты', html:()=>projectsList(CONFIG.projects, false)}
     ]
   },
   {

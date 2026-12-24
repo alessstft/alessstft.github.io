@@ -29,13 +29,13 @@ function contacts(el){
 }
 contacts($('contacts')); contacts($('contacts2'));
 
-const edgeNums = ['1', '1A', '2', '2A', '3', '3A', '4', '4A', '5', '5A'];
+const edgeNums = ROLES.flatMap((_, i) => [String(i + 1), (i + 1) + 'A']);
 function renderStrip(){
   $('strip').innerHTML = ROLES.map((_, i) => { const r = role(i); return (
     '<button class="frame" role="tab" id="f-'+r.id+'" aria-selected="'+(i===current)+'" data-i="'+i+'">' +
     '<span class="img ph-'+r.id+'" style="--sz:'+r.sz+';--pos:'+r.pos+'"></span>' +
     '<span class="cap">'+r.label+'<small>'+r.sub+'</small></span>' + circle + '</button>'); }
-  ).join('') + ROLES.map((r,i)=>'<span class="edge" style="left:calc('+(i*20)+'% + 16px)">▸ '+edgeNums[i*2]+'   '+UI[lang].edge+'   '+edgeNums[i*2+1]+'</span>').join('');
+  ).join('') + ROLES.map((r,i)=>'<span class="edge" style="left:calc('+(i*(100/ROLES.length))+'% + 16px)">▸ '+edgeNums[i*2]+'   '+UI[lang].edge+'   '+edgeNums[i*2+1]+'</span>').join('');
 }
 
 let current = 0, currentBranch = 0;
