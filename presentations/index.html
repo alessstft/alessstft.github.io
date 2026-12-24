@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Презентации проектов — Алеся Бацаценко</title>
+<meta name="description" content="Презентации пяти проектов 2026 года: ШколаОнлайн, React и Angular, Yandex Cloud, зимняя практика РПО и рейтинг VPS/VDS + VK ORD. PDF, PPTX и текст выступления.">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230B0B0C'/><text x='50' y='68' font-family='Arial' font-size='52' font-weight='800' fill='%23D7FF3E' text-anchor='middle'>А</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0B0B0C;--ink:#F2EEE3;--muted:#8E8E86;--acid:#D7FF3E;--coral:#FF5A3C;--line:rgba(242,238,227,.14);--card:#111112;--display:"Unbounded","Arial Black",sans-serif;--text:"Inter Tight","Segoe UI",system-ui,sans-serif;--mono:"JetBrains Mono","Consolas",monospace;--pad:clamp(20px,5vw,72px);--max:1180px}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--text);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:clamp(28px,5vw,64px) var(--pad) 64px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:clamp(36px,6vw,72px)}
+.logo{font-family:var(--display);font-weight:800;font-size:22px;letter-spacing:-.02em}
+.logo span{color:var(--acid)}
+.back{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--acid);color:var(--acid);padding:9px 16px;border-radius:999px;transition:background .2s,color .2s}
+.back:hover{background:var(--acid);color:#0B0B0C}
+.kicker{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--acid);margin:0 0 16px}
+h1{font-family:var(--display);font-weight:800;text-transform:uppercase;font-size:clamp(34px,5.4vw,68px);line-height:.95;letter-spacing:-.03em;margin:0 0 20px}
+.lead{color:var(--muted);font-size:clamp(17px,1.7vw,20px);max-width:60ch;margin:0 0 clamp(32px,5vw,56px)}
+.list{display:grid;gap:14px}
+.deck{background:var(--card);border:1px solid var(--line);padding:clamp(20px,3vw,30px);display:grid;grid-template-columns:64px minmax(0,1fr);gap:clamp(14px,2.5vw,28px);transition:border-color .25s,transform .25s}
+.deck:hover{border-color:var(--acid);transform:translateY(-3px)}
+.num{font-family:var(--display);font-weight:600;font-size:clamp(28px,3.2vw,40px);line-height:1;color:var(--acid)}
+.deck h2{font-family:var(--display);font-weight:600;font-size:clamp(19px,2.2vw,27px);line-height:1.12;text-transform:uppercase;letter-spacing:-.01em;margin:0 0 8px}
+.deck p{color:var(--muted);font-size:15px;margin:0 0 14px;max-width:70ch}
+.meta{font-family:var(--mono);font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px}
+.links a{font-family:var(--mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;border-bottom:1px solid var(--acid);padding-bottom:2px;transition:color .2s}
+.links a:hover{color:var(--acid)}
+.links a.alt{border-bottom-color:var(--line)}
+.links a.alt:hover{border-bottom-color:var(--acid)}
+.note{margin-top:36px;color:var(--muted);font-size:14px;max-width:70ch}
+.note code{font-family:var(--mono);font-size:12.5px;color:var(--ink)}
+footer{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+@media (max-width:600px){.deck{grid-template-columns:1fr;gap:10px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="logo" href="../">АБ<span>.</span></a>
+    <a class="back" href="../">← На главную портфолио</a>
+  </div>
+
+  <p class="kicker">Портфолио · 2026 · GitHub @alessstft</p>
+  <h1>Презентации<br>проектов</h1>
+  <p class="lead">Пять проектов 2026 года: у каждого — презентация на 10 слайдов, PDF для просмотра в браузере, PPTX для редактирования и текст выступления по слайдам. В PPTX эти же тексты встроены в заметки докладчика.</p>
+
+  <div class="list">
+    <article class="deck">
+      <div class="num">01</div>
+      <div>
+        <h2>ШколаОнлайн — электронный журнал и дневник</h2>
+        <p class="meta">ASP.NET Core 8 · Razor Pages · EF Core + SQLite · SignalR · REST API v1/v2 · Telegram Bot</p>
+        <p>Электронный журнал, дневник, уроки и ДЗ, чат сотрудников и Telegram-бот с уведомлениями. Два интерфейса — тетрадь ученика и бумажный журнал. 6 ролей, 13 таблиц, 2 хаба SignalR.</p>
+        <div class="links">
+          <a href="shkola-online.pdf" target="_blank" rel="noopener">Смотреть PDF ↗</a>
+          <a class="alt" href="shkola-online.pptx">Скачать PPTX</a>
+          <a class="alt" href="shkola-online-story.md" target="_blank" rel="noopener">Текст выступления</a>
+          <a class="alt" href="https://github.com/alessstft/Diary_shool" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deck">
+      <div class="num">02</div>
+      <div>
+        <h2>React и Angular: от доски заявок до ИИ-диспетчера</h2>
+        <p class="meta">React 19 · TypeScript · Vite · Angular 22 · PocketBase · Docker · n8n · Ollama · Vitest</p>
+        <p>Четыре модуля: доска заявок от localStorage до PocketBase и ИИ-диспетчера, монитор сайтов с ночной проверкой, Angular-версия и дайджест новостей. 4 приложения, 32 теста, Lighthouse 100.</p>
+        <div class="links">
+          <a href="react-course.pdf" target="_blank" rel="noopener">Смотреть PDF ↗</a>
+          <a class="alt" href="react-course.pptx">Скачать PPTX</a>
+          <a class="alt" href="react-course-story.md" target="_blank" rel="noopener">Текст выступления</a>
+          <a class="alt" href="https://github.com/alessstft/React" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="alt" href="https://alessstft.github.io/monitoring/" target="_blank" rel="noopener">Демо ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deck">
+      <div class="num">03</div>
+      <div>
+        <h2>Yandex Cloud: инфраструктура и сайт «Горизонт»</h2>
+        <p class="meta">Yandex Cloud · VPC · Compute Cloud · Ubuntu 24.04 · Nginx · Gunicorn · Flask · systemd</p>
+        <p>Сеть из пяти подсетей, группы безопасности, статический IP с DDoS-защитой и ВМ с Flask-сайтом и загрузкой работ. Nginx → Gunicorn (3 воркера) → Flask, 978,13 ₽/мес.</p>
+        <div class="links">
+          <a href="yandex-cloud.pdf" target="_blank" rel="noopener">Смотреть PDF ↗</a>
+          <a class="alt" href="yandex-cloud.pptx">Скачать PPTX</a>
+          <a class="alt" href="yandex-cloud-story.md" target="_blank" rel="noopener">Текст выступления</a>
+          <a class="alt" href="https://github.com/alessstft/yandex_cloud" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="alt" href="http://51.250.113.21" target="_blank" rel="noopener">Демо ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deck">
+      <div class="num">04</div>
+      <div>
+        <h2>Зимняя практика РПО · 2026: от клика до заявки</h2>
+        <p class="meta">GA4 · UTM · Google Таблицы · Apps Script · n8n · HTML/CSS/JS · QA</p>
+        <p>Пять дней академии: воронка и качество данных, UTM и GA4, сайт барбершопа «Фейд Клаб» с 20 событиями, календарём записи и приёмником заявок, QA-сверка и приёмка. 20 отчётов.</p>
+        <div class="links">
+          <a href="winter-practice.pdf" target="_blank" rel="noopener">Смотреть PDF ↗</a>
+          <a class="alt" href="winter-practice.pptx">Скачать PPTX</a>
+          <a class="alt" href="winter-practice-story.md" target="_blank" rel="noopener">Текст выступления</a>
+          <a class="alt" href="https://github.com/alessstft/winter-practice-2026-template-main" target="_blank" rel="noopener">GitHub ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="deck">
+      <div class="num">05</div>
+      <div>
+        <h2>Рейтинг VPS/VDS + VK ORD</h2>
+        <p class="meta">Node.js 22 · Express 5 · SQLite · Vanilla JS · VK ORD API · GitHub Actions</p>
+        <p>Доработка таблицы и фильтров, учёт реальных показов с защитой от ботов и дублей, выгрузка статистики в VK ORD, планировщик и админ-панель. 18 автотестов, демо на GitHub Pages.</p>
+        <div class="links">
+          <a href="vk-ord.pdf" target="_blank" rel="noopener">Смотреть PDF ↗</a>
+          <a class="alt" href="vk-ord.pptx">Скачать PPTX</a>
+          <a class="alt" href="vk-ord-story.md" target="_blank" rel="noopener">Текст выступления</a>
+          <a class="alt" href="https://github.com/alessstft/VK_ORD_API" target="_blank" rel="noopener">GitHub ↗</a>
+          <a class="alt" href="https://alessstft.github.io/VK_ORD_API/" target="_blank" rel="noopener">Демо ↗</a>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <p class="note">Как открыть: PDF открывается прямо в браузере, PPTX — в PowerPoint или Google Презентациях (там же лежат заметки докладчика). Тексты выступления — в файлах <code>*-story.md</code>. Описания всех проектов — на <a href="../" style="border-bottom:1px solid var(--acid)">главной странице портфолио</a>.</p>
+
+  <footer>
+    <span>© 2026 Алеся Бацаценко · Портфолио</span>
+    <span>GitHub: github.com/alessstft</span>
+  </footer>
+</div>
+</body>
+</html>
