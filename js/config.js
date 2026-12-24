@@ -5,6 +5,7 @@
    Поля проекта:
      title, role, desc — обязательные
      year   — бейдж года (необязательно)
+     spec   — специальности, где показывать проект: 'dev' (программист), 'marketing' (маркетинг и аналитика)
      stack  — список технологий (необязательно)
      highlights — 2–3 главных результата (необязательно)
      url    — презентация (PDF/PPTX в папке presentations/)
@@ -29,6 +30,7 @@ const CONFIG = {
       title: 'ШколаОнлайн — электронный журнал и дневник',
       role:  'Full-stack · ASP.NET Core',
       year:  '2026',
+      spec:  ['dev'],
       stack: ['C#', 'ASP.NET Core 8', 'Razor Pages', 'EF Core', 'SQLite', 'SignalR', 'Telegram Bot'],
       desc:  'Школьный журнал и дневник в одном сервисе: оценки, посещаемость, уроки и домашние задания, чат сотрудников и Telegram-бот, который сам присылает оценки, ДЗ и напоминания об экзаменах. Два интерфейса — тетрадь для ученика и бумажный журнал для учителя.',
       highlights: [
@@ -53,6 +55,7 @@ const CONFIG = {
       title: 'React и Angular: от доски заявок до ИИ-диспетчера',
       role:  'Frontend · React / Angular',
       year:  '2026',
+      spec:  ['dev'],
       stack: ['React 19', 'TypeScript', 'Vite', 'Angular 22', 'PocketBase', 'Docker', 'n8n', 'Ollama', 'Vitest'],
       desc:  'Четыре модуля по дисциплине «Фронтенд в эпоху ИИ». Доска заявок ИТ-отдела колледжа выросла от localStorage до PocketBase, ИИ-диспетчера на Ollama и Telegram-бота; рядом — монитор сайтов с ночной проверкой и уведомлениями, его Angular-версия и новостной дайджест.',
       highlights: [
@@ -78,6 +81,7 @@ const CONFIG = {
       title: 'Yandex Cloud: инфраструктура и сайт «Горизонт»',
       role:  'DevOps · Linux',
       year:  '2026',
+      spec:  ['dev'],
       stack: ['Yandex Cloud', 'VPC', 'Compute Cloud', 'Ubuntu 24.04', 'Nginx', 'Gunicorn', 'Flask', 'systemd'],
       desc:  'Облачная инфраструктура учебного центра с нуля: сеть из пяти подсетей, группы безопасности по принципу минимальных привилегий, статический IP с DDoS-защитой и виртуальная машина с Flask-сайтом «Горизонт» и портфолио загрузки файлов.',
       highlights: [
@@ -99,26 +103,29 @@ const CONFIG = {
       }
     },
     {
-      title: 'Зимняя практика РПО · 2026: от клика до заявки',
-      role:  'Веб-аналитик · маркетолог',
+      title: 'Зимняя практика РПО · 2026: веб-аналитика и SEO',
+      role:  'Веб-аналитик · SEO · маркетолог',
       year:  '2026',
-      stack: ['GA4', 'UTM', 'Google Таблицы', 'Apps Script', 'n8n', 'HTML/CSS/JS', 'QA'],
-      desc:  'Пять дней зимней академии: разбор воронки и качества данных, UTM-метки и GA4, приём заявок в Google Таблицу, сайт барбершопа «Фейд Клаб» с 20 событиями аналитики, календарём записи и формой, а также QA-сверка и приёмка проекта.',
+      spec:  ['marketing'],
+      stack: ['GA4', 'UTM', 'SEO', 'Google Таблицы', 'Apps Script', 'n8n', 'HTML/CSS/JS', 'QA'],
+      desc:  'Пять дней зимней академии: веб-аналитика и SEO-база сайта, разбор воронки и качества данных, UTM-метки и GA4, приём заявок в Google Таблицу, сайт барбершопа «Фейд Клаб» с 20 событиями аналитики, календарём записи и формой, а также QA-сверка и приёмка проекта.',
       highlights: [
         '20 отчётов за 5 дней: воронка 40% против 30%, чистка реестра заявок, сверка 254 / 22 / 19 / 13',
         'Сайт «Фейд Клаб»: 8 страниц + 404, 20 событий GA4, 12 UTM-меток, календарь на 14 дней и .ics',
+        'SEO-база: уникальные title и description, Open Graph, OG-картинки, один h1 и семантические h2',
         'Приёмник Apps Script: 13 столбцов, защита от дублей, 14 проверок из 14 на Node-моке'
       ],
       url:   'presentations/winter-practice.pdf',
       repo:  'https://github.com/alessstft/winter-practice-2026-template-main',
       demo:  'https://ga4-analytics-lab-woad.vercel.app',
       en: {
-        title: 'Winter Practice 2026: from click to lead',
-        role:  'Web analyst · marketer',
-        desc:  'Five days of the winter academy: funnel and data-quality analysis, UTM tags and GA4, collecting leads in Google Sheets, a barbershop “Fade Club” website with 20 analytics events, a booking calendar and a form, plus QA reconciliation and project acceptance.',
+        title: 'Winter Practice 2026: web analytics & SEO',
+        role:  'Web analyst · SEO · marketer',
+        desc:  'Five days of the winter academy: web analytics and an SEO foundation for the website, funnel and data-quality analysis, UTM tags and GA4, collecting leads in Google Sheets, a barbershop “Fade Club” website with 20 analytics events, a booking calendar and a form, plus QA reconciliation and project acceptance.',
         highlights: [
           '20 reports in 5 days: 40% vs 30% conversion, lead registry cleanup, reconciliation 254 / 22 / 19 / 13',
           '“Fade Club” website: 8 pages + 404, 20 GA4 events, 12 UTM tags, a 14-day booking calendar and .ics',
+          'SEO foundation: unique title and description, Open Graph, OG images, a single h1 and semantic h2',
           'Apps Script lead receiver: 13 columns, duplicate protection, 14/14 checks on a Node mock'
         ]
       }
@@ -127,6 +134,7 @@ const CONFIG = {
       title: 'Рейтинг VPS/VDS + VK ORD',
       role:  'Full-stack · Node.js',
       year:  '2026',
+      spec:  ['dev', 'marketing'],
       stack: ['Node.js 22', 'Express 5', 'SQLite', 'Vanilla JS', 'VK ORD API', 'GitHub Actions'],
       desc:  'Доработала таблицу рейтинга VPS/VDS и добавила учёт реальных показов с защитой от ботов и дублей, интеграцию с REST API VK ORD, ежемесячный планировщик выгрузки и админ-панель. Безопасное демо опубликовано на GitHub Pages.',
       highlights: [
@@ -151,6 +159,7 @@ const CONFIG = {
     {
       title: 'CRM для агрегатора заявок',
       role:  'Менеджер проекта',
+      spec:  ['dev'],
       desc:  'Единая база для управления заявками, рекламой и бухгалтерией небольшой службы бытового ремонта.',
       url:   'https://docs.google.com/presentation/d/16yZVwII9pjvKSot1GM-i-0wvH7UrpT1DziM3VpMRDdU/edit?usp=sharing',
       en: {
@@ -162,6 +171,7 @@ const CONFIG = {
     {
       title: 'Видеоконференции во внутренней сети',
       role:  'Тимлид',
+      spec:  ['dev'],
       desc:  'Разработка высокопроизводительного и удобного сервиса для видеоконференций, сочетающего богатый функционал популярных аналогов с современной технической реализацией.',
       url:   'https://docs.google.com/presentation/d/18D_ciZPjcyScoSYJiglOrLQ3TXoHy8blSz_BJmtouOo/edit?usp=sharing',
       en: {
@@ -173,6 +183,7 @@ const CONFIG = {
     {
       title: 'ТГ-бот для путешественников',
       role:  'Фуллстек',
+      spec:  ['dev'],
       desc:  'Поступила задача: «Хочу себе в компанию бота, с которым буду отправлять своих клиентов по разным городам России». Остальное — наша задача: от идеи до реализации.',
       url:   'https://docs.google.com/presentation/d/1aFZ9oMPxnuX5VPzGbtBziPQZmrQBNlvrpITH5WyXnWc/edit?usp=sharing',
       en: {

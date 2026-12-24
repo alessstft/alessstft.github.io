@@ -7,7 +7,7 @@ const ROLES_EN = [
   {
     label:'My projects', sub:'8 works · GitHub',
     meta:'portfolio · 2026', title:'Projects you can open',
-    lead:'Five new 2026 projects and three earlier cases: a school gradebook on ASP.NET Core, a React/Angular app with an AI dispatcher, cloud infrastructure in Yandex Cloud, a winter web-analytics practice and a VK ORD integration. Each one comes with a presentation and a GitHub link.',
+    lead:'Five new 2026 projects and three earlier cases: a school gradebook on ASP.NET Core, a React/Angular app with an AI dispatcher, cloud infrastructure in Yandex Cloud, a winter web-analytics and SEO practice, and a VK ORD integration. Each one comes with a presentation and a GitHub link. Projects are also grouped by specialty: development under “Developer”, analytics and marketing under “Marketing & analytics”.',
     branches:[
       {name:'Projects · 2026', html:()=>projectsList(CONFIG.projects.filter(isNewProject), true)},
       {name:'Earlier cases', html:()=>projectsList(CONFIG.projects.filter(p=>!isNewProject(p)), true)},
@@ -22,7 +22,7 @@ const ROLES_EN = [
       {name:'Project manager', html:()=>'<p>Today I make sure a project reaches its goal — on time and in the shape the client actually needs.</p>'+li(['Translate business needs into tasks the team understands — and back','Plan sprints and track product growth','Keep the client and the developers in sync','Check quality before every release'])},
       {name:'Team lead', html:()=>'<p>I have led — and still lead — a development team, from task planning to launch.</p>'+li(['Assigned tasks based on each person’s strengths','Reviewed code and helped with the hardest problems','Made technical decisions together with the team','Helped newcomers get up to speed'])},
       {name:'Developer', html:()=>'<p>I’m growing as a frontend developer: I love interfaces that don’t just work but feel good to use. On some projects I handled the server side or worked full-stack.</p><div class="chips">'+CONFIG.stack.map(s=>'<span class="chip">'+s+'</span>').join('')+'</div>'},
-      {name:'Projects', html:()=>projectsList(CONFIG.projects, true)}
+      {name:'Projects', html:()=>specProjects('dev', true)}
     ]
   },
   {
@@ -46,14 +46,15 @@ const ROLES_EN = [
     ]
   },
   {
-    label:'Coffee shop marketer', sub:'revenue ×2',
-    meta:'social media, promos, analytics', title:'Coffee shop marketer',
-    lead:'Grew the coffee shop on social media and worked out how to bring guests in — and make them come back.',
+    label:'Marketing & analytics', sub:'revenue ×2 · GA4 · SEO · VK ORD',
+    meta:'social media, promos, web analytics, SEO', title:'Marketing & analytics',
+    lead:'Grew the coffee shop on social media and doubled its revenue. In my 2026 projects I worked with web analytics and an SEO foundation for the website, UTM tags, GA4, lead collection and ad impression accounting for VK ORD.',
     branches:[
+      {name:'Projects', html:()=>specProjects('marketing', true)},
       {name:'Result', html:()=>'<p class="result">×2</p><p>The coffee shop’s revenue doubled during my time there.</p>'},
       {name:'Social media', html:()=>li(['Ran the coffee shop’s social media','Built strategies and analyzed the results'])},
       {name:'Promos & posters', html:()=>li(['Came up with and launched promotions','Created posters and social media visuals with Figma and AI tools'])},
-      {name:'Analytics', html:()=>'<p>Tracked what worked: which promos paid off, which posts brought in guests, and on which days and hours sales dipped.</p>'},
+      {name:'Analytics', html:()=>'<p>Tracked what worked for the coffee shop: which promos paid off, which posts brought in guests, and on which days and hours sales dipped.</p><p>In my 2026 projects I focused on web analytics: funnels, GA4 events, UTM tagging, an SEO foundation, lead reconciliation and ad impression accounting in VK ORD.</p>'},
       {name:'Certificates', html:()=>'<p>I keep learning marketing and online sales.</p>'+certs(true)}
     ]
   },
