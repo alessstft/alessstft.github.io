@@ -5,24 +5,14 @@
    ============================================================ */
 const ROLES_EN = [
   {
-    label:'My projects', sub:'8 works · GitHub',
-    meta:'portfolio · 2026', title:'Projects you can open',
-    lead:'Five new 2026 projects and three earlier cases: a school gradebook on ASP.NET Core, a React/Angular app with an AI dispatcher, cloud infrastructure in Yandex Cloud, a winter web-analytics and SEO practice, and a VK ORD integration. Each one comes with a presentation and a GitHub link. Projects are also grouped by specialty: development under “Developer”, analytics and marketing under “Marketing & analytics”.',
-    branches:[
-      {name:'Projects · 2026', html:()=>projectsList(CONFIG.projects.filter(isNewProject), true)},
-      {name:'Earlier cases', html:()=>projectsList(CONFIG.projects.filter(p=>!isNewProject(p)), true)},
-      {name:'Stack', html:()=>'<p>Tools I use to build projects:</p><div class="chips">'+CONFIG.stack.map(s=>'<span class="chip">'+s+'</span>').join('')+'</div><p>Every project above includes a short description, three key results, a presentation and a GitHub link. The presentations live in the <a class="gh" href="presentations/">presentations/</a> folder of this repository.</p>'}
-    ]
-  },
-  {
     label:'Developer', sub:'project manager',
     meta:'path: developer → team lead → project manager (PM)', title:'Development & project management',
     lead:'I grew from developer to project manager. My specialty is frontend, but on some projects I owned the backend and the full development cycle. Products we launched are running in several companies.',
     branches:[
+      {name:'Projects', html:()=>specProjects('dev', true)},
       {name:'Project manager', html:()=>'<p>Today I make sure a project reaches its goal — on time and in the shape the client actually needs.</p>'+li(['Translate business needs into tasks the team understands — and back','Plan sprints and track product growth','Keep the client and the developers in sync','Check quality before every release'])},
       {name:'Team lead', html:()=>'<p>I have led — and still lead — a development team, from task planning to launch.</p>'+li(['Assigned tasks based on each person’s strengths','Reviewed code and helped with the hardest problems','Made technical decisions together with the team','Helped newcomers get up to speed'])},
-      {name:'Developer', html:()=>'<p>I’m growing as a frontend developer: I love interfaces that don’t just work but feel good to use. On some projects I handled the server side or worked full-stack.</p><div class="chips">'+CONFIG.stack.map(s=>'<span class="chip">'+s+'</span>').join('')+'</div>'},
-      {name:'Projects', html:()=>specProjects('dev', true)}
+      {name:'Developer', html:()=>'<p>I’m growing as a frontend developer: I love interfaces that don’t just work but feel good to use. On some projects I handled the server side or worked full-stack.</p><div class="chips">'+CONFIG.stack.map(s=>'<span class="chip">'+s+'</span>').join('')+'</div>'}
     ]
   },
   {
@@ -46,7 +36,7 @@ const ROLES_EN = [
     ]
   },
   {
-    label:'Marketing & analytics', sub:'revenue ×2 · GA4 · SEO · VK ORD',
+    label:'Marketing & analytics', sub:'revenue ×2 · GA4 · SEO',
     meta:'social media, promos, web analytics, SEO', title:'Marketing & analytics',
     lead:'Grew the coffee shop on social media and doubled its revenue. In my 2026 projects I worked with web analytics and an SEO foundation for the website, UTM tags, GA4, lead collection and ad impression accounting for VK ORD.',
     branches:[
